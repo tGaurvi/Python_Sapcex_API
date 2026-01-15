@@ -1,0 +1,5 @@
+api_url: "https://api.spacexdata.com/v5/launches/latest"
+timeout: 15
+output_files: "output/output.json"
+log_files: "logs/app.log"
+log_level: "INFO"
