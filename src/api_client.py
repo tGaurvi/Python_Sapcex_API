@@ -23,3 +23,5 @@ def fetch_api_data():
     except requests.exceptions.RequestException as e:
         logging.error(f"Error fetching data from Spacex API: {e}")
         return None
+
+# print(fetch_api_data())

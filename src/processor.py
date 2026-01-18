@@ -7,6 +7,7 @@ def process_data(launch):
         "name": launch.get("name"),
         "date_utc": launch.get("date_utc"),
         "success": launch.get("success"),
+        "flight_number": launch.get("flight_number"),
         "details": launch.get("details")
     }
 
